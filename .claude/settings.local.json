@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start *)",
+      "Bash(node *)",
+      "Bash(python -m http.server 8080)",
+      "Bash(gh auth *)",
+      "Bash(git *)",
+      "Bash(winget install *)"
+    ]
+  }
+}
